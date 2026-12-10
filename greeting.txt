@@ -1,1 +1,2 @@
-﻿Hello from MAIN branch! (conflict)
+Hello from resolved conflict!
+
